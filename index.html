@@ -83,6 +83,27 @@
       <rect x="12" y="12" width="3" height="3" rx="0.5" fill="#FBBC04"/>
       <rect x="7" y="17" width="3" height="3" rx="0.5" fill="#EA4335"/>
     </symbol>
+    <symbol id="icon-privacy" viewBox="0 0 48 48">
+      <path d="M24 6L10 12v10c0 9 6 15.5 14 18 8-2.5 14-9 14-18V12L24 6z" fill="none" stroke="#B8734A" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="19" y="21" width="10" height="9" rx="2" fill="none" stroke="#4A3C2F" stroke-width="1.6"/>
+      <path d="M24 25v3" stroke="#4A3C2F" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="24" cy="19.5" r="2" fill="none" stroke="#4A3C2F" stroke-width="1.6"/>
+      <path d="M16 14c2-3 5-4.5 8-4.5s6 1.5 8 4.5" fill="none" stroke="#E8D9C8" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    </symbol>
+    <symbol id="icon-agreement" viewBox="0 0 48 48">
+      <path d="M12 8h20l8 8v24a3 3 0 01-3 3H12a3 3 0 01-3-3V11a3 3 0 013-3z" fill="none" stroke="#B8734A" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M32 8v8h8" fill="none" stroke="#B8734A" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M16 24h16M16 30h11" stroke="#4A3C2F" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M28 34c2 2 5 2 7 0" fill="none" stroke="#B8734A" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="34" cy="34" r="1.5" fill="#B8734A"/>
+    </symbol>
+    <symbol id="icon-supervision" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="14" fill="none" stroke="#E8D9C8" stroke-width="2"/>
+      <ellipse cx="24" cy="24" rx="9" ry="6" fill="none" stroke="#4A3C2F" stroke-width="1.8"/>
+      <circle cx="24" cy="24" r="3" fill="#B8734A"/>
+      <path d="M24 10v4M24 34v4M10 24h4M34 24h4" stroke="#B8734A" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+      <path d="M14 14l3 3M31 31l3 3M34 14l-3 3M17 31l-3 3" stroke="#B8734A" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+    </symbol>
   </svg>
 
   <div class="preloader" id="preloader" aria-hidden="true">
@@ -279,17 +300,17 @@
         </div>
         <div class="process-grid">
           <article class="process-card reveal">
-            <div class="process-card__icon">🔒</div>
+            <div class="process-card__icon" aria-hidden="true"><svg width="32" height="32"><use href="#icon-privacy"/></svg></div>
             <h3><a href="polityka-konfidentsiynosti.html" class="social-link" style="text-decoration:none;">Конфіденційність</a></h3>
             <p>Вся інформація, отримана на консультаціях, конфіденційна і не розголошується — окрім випадків, передбачених законом. <a href="polityka-konfidentsiynosti.html" class="social-link">Політика конфіденційності</a></p>
           </article>
           <article class="process-card reveal reveal-delay-1">
-            <div class="process-card__icon">🤝</div>
+            <div class="process-card__icon" aria-hidden="true"><svg width="32" height="32"><use href="#icon-agreement"/></svg></div>
             <h3><a href="terapevtychna-ugoda.html" class="social-link" style="text-decoration:none;">Терапевтична угода</a></h3>
             <p>Спільні правила взаємодії, які формують довіру і допомагають нам працювати ефективно з обох сторін. <a href="terapevtychna-ugoda.html" class="social-link">Повний текст угоди</a></p>
           </article>
           <article class="process-card reveal reveal-delay-2">
-            <div class="process-card__icon">👁</div>
+            <div class="process-card__icon" aria-hidden="true"><svg width="32" height="32"><use href="#icon-supervision"/></svg></div>
             <h3>Супервізія</h3>
             <p>Інколи випадки виносяться на супервізійні зустрічі — з повним дотриманням анонімності, для підвищення якості роботи.</p>
           </article>
@@ -378,27 +399,13 @@
             </div>
           </div>
           <p class="contact-panel__line"><strong>Кому:</strong> дорослим (18+) із запитами тривоги, самооцінки, стосунків, вигорання.</p>
-          <p class="contact-panel__line"><strong>Формат:</strong> Zoom, Google Meet або <a href="https://t.me/demo_psychologist_ua" class="social-link" target="_blank" rel="noopener noreferrer">Telegram</a>, 60 хвилин, 1000 грн.</p>
-          <div class="contact-panel__actions">
-            <a href="https://ig.me/m/demo_psychologist_ua" class="contact-chip contact-chip--ig" target="_blank" rel="noopener noreferrer">
-              <img src="assets/images/ico/Instagram_icon.webp" alt="" width="32" height="32" class="brand-icon">
-              <span class="contact-chip__text">
-                <span class="contact-chip__label">Instagram</span>
-                <span class="contact-chip__value">@demo_psychologist_ua</span>
-              </span>
-            </a>
-            <a href="https://t.me/demo_psychologist_ua" class="contact-chip contact-chip--tg" target="_blank" rel="noopener noreferrer">
-              <img src="assets/images/ico/Telegram_2019_Logo.svg.webp" alt="" width="32" height="32" class="brand-icon">
-              <span class="contact-chip__text">
-                <span class="contact-chip__label">Telegram</span>
-                <span class="contact-chip__value">@demo_psychologist_ua</span>
-              </span>
-            </a>
-            <a href="tel:+380000000000" class="contact-chip contact-chip--phone">
-              <span class="contact-chip__phone-icon" aria-hidden="true">☎</span>
-              <span class="contact-chip__text">
-                <span class="contact-chip__label">Телефон</span>
-                <span class="contact-chip__value">+380 00 000 00 00</span>
+          <p class="contact-panel__line"><strong>Формат:</strong> онлайн-консультація 60 хвилин · 1000 грн · підтвердження після оплати.</p>
+          <div class="contact-panel__booking">
+            <a href="https://calendar.app.google/x67fDKayiyGxGdEG7" class="contact-panel__calendar" target="_blank" rel="noopener noreferrer">
+              <span class="contact-panel__calendar-icon" aria-hidden="true"><svg width="28" height="28"><use href="#icon-calendar"/></svg></span>
+              <span class="contact-panel__calendar-text">
+                <span class="contact-panel__calendar-label">Запис на консультацію</span>
+                <span class="contact-panel__calendar-value">Забронюйте зручний час у календарі</span>
               </span>
             </a>
           </div>
@@ -450,7 +457,7 @@
         <div class="reveal" style="text-align:center; max-width:40rem; margin-inline:auto;">
           <span class="eyebrow">Наступний крок</span>
           <h2 class="section-title">Записатися на консультацію</h2>
-          <p class="section-lead" style="margin-inline:auto;">Оберіть зручний час у календарі, напишіть у месенджер або залиште заявку — без зобов'язань. Відповім особисто протягом 24 годин.</p>
+          <p class="section-lead" style="margin-inline:auto;">Оберіть зручний час у календарі або напишіть у месенджер — без зобов'язань. Відповім особисто протягом 24 годин.</p>
         </div>
 
         <div class="booking__channels-wrap reveal">
@@ -468,22 +475,16 @@
               <img src="assets/images/ico/Instagram_icon.webp" alt="" width="44" height="44" class="brand-icon">
             </div>
             <h3>Instagram Direct</h3>
-            <p>Напишіть <span class="channel-card__handle">@demo_psychologist_ua</span> — найшвидший спосіб зв'язатися</p>
-            <span class="btn btn--ghost">Написати в Direct</span>
+            <p><span class="channel-card__handle">@demo_psychologist_ua</span></p>
+            <span class="btn btn--ghost">Записатися через Direct</span>
           </a>
           <a href="https://t.me/demo_psychologist_ua" class="channel-card channel-card--tg reveal reveal-delay-2" target="_blank" rel="noopener noreferrer">
             <div class="channel-card__icon channel-card__icon--brand">
               <img src="assets/images/ico/Telegram_2019_Logo.svg.webp" alt="" width="44" height="44" class="brand-icon">
             </div>
             <h3>Telegram</h3>
-            <p><span class="channel-card__handle">@demo_psychologist_ua</span> або <span class="channel-card__phone">+380 00 000 00 00</span></p>
-            <span class="btn btn--ghost">Відкрити Telegram</span>
-          </a>
-          <a href="#booking-form" class="channel-card channel-card--form reveal reveal-delay-3" data-scroll="booking-form">
-            <div class="channel-card__icon"><svg aria-hidden="true"><use href="#icon-form"/></svg></div>
-            <h3>Форма на сайті</h3>
-            <p>Залиште заявку — я зв'яжуся з вами особисто</p>
-            <span class="btn btn--ghost">Заповнити форму</span>
+            <p><span class="channel-card__handle">@demo_psychologist_ua</span></p>
+            <span class="btn btn--ghost">Надіслати запит у Telegram</span>
           </a>
         </div>
         </div>

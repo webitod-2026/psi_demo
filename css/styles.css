@@ -744,14 +744,18 @@ select {
   box-shadow: var(--shadow-soft);
 }
 .process-card__icon {
-  width: 3rem;
-  height: 3rem;
-  border-radius: 1rem;
-  background: var(--bg);
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 1.15rem;
+  background: linear-gradient(145deg, #FAF7F2 0%, #F0E8DC 100%);
+  border: 1px solid rgba(184, 115, 74, 0.18);
   display: grid;
   place-items: center;
-  font-size: 1.4rem;
   margin-bottom: 1.25rem;
+  box-shadow: 0 8px 20px rgba(74, 60, 47, 0.06);
+}
+.process-card__icon svg {
+  display: block;
 }
 .process-card h3 {
   margin: 0 0 0.75rem;
@@ -916,11 +920,11 @@ select {
 }
 .booking__channels {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
-@media (max-width: 1100px) {
-  .booking__channels { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 900px) {
+  .booking__channels { grid-template-columns: 1fr; }
 }
 .channel-card {
   padding: 1.75rem 1.5rem;
@@ -1182,6 +1186,52 @@ select {
   line-height: 1.65;
 }
 .contact-panel__line strong { color: var(--text-dark); }
+.contact-panel__booking {
+  margin-top: 1.35rem;
+}
+.contact-panel__calendar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: calc(var(--radius-sm) + 2px);
+  background: linear-gradient(145deg, #fff 0%, #FAF7F2 100%);
+  border: 1px solid rgba(66, 133, 244, 0.22);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.contact-panel__calendar:hover {
+  transform: translateY(-2px);
+  border-color: rgba(66, 133, 244, 0.45);
+  box-shadow: 0 16px 36px rgba(66, 133, 244, 0.12);
+}
+.contact-panel__calendar-icon {
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 3.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.contact-panel__calendar-text {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.contact-panel__calendar-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.contact-panel__calendar-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.2;
+  color: var(--text-dark);
+}
 .contact-panel__actions {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
